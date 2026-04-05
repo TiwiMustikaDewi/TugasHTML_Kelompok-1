@@ -50,7 +50,6 @@ body {
     50% { opacity: 1; } 
 }
 
-/* IKBAL */
 /* Header */
 header {
     position: fixed; 
@@ -69,7 +68,7 @@ header {
     border-radius: 100px; 
     z-index: 1000;
 }
-
+/* IKBAL */
 .logo { font-weight: 800; }
 .logo span { color: var(--primary-green); }
 
@@ -181,7 +180,6 @@ section {
     border: 2px solid var(--primary-green); 
     overflow: hidden; }
 
-/* TIWI */
 /*Glass Card*/
 .glass-card {
     background: var(--glass); 
@@ -210,7 +208,7 @@ box-shadow:
         0 0 40px #22c55e1a, 
         inset 0 0 15px #22c55e1a;
     }
-
+/* TIWI */
 /*Efek Hover Berjalan pada Nama Project*/
 .glass-card.hover-colorful {
     background: #020502; 
